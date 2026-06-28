@@ -52,7 +52,7 @@ const posts = [
 export default function BlogPage() {
   return (
     <main className="min-h-screen bg-[#050505] pt-28 pb-32">
-      <div className="max-w-4xl mx-auto px-6 md:px-12">
+      <div className="w-full max-w-[2000px] mx-auto px-6 md:px-12 lg:px-24">
         <div className="mb-16">
           <span className="text-sm font-medium tracking-widest text-emerald-400 uppercase">Writing</span>
           <h1 className="mt-3 text-5xl md:text-7xl font-black tracking-tight text-white mb-6">Blog</h1>

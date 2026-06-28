@@ -38,13 +38,13 @@ export function Header() {
             : "py-5 bg-transparent"
         }`}
       >
-        <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between">
+        <div className="max-w-8xl mx-auto px-6 md:px-12 flex items-center justify-between">
           {/* Logo */}
           <Link
             href="/"
             className="text-white font-black text-xl tracking-tight hover:text-emerald-400 transition-colors duration-300"
           >
-            MS<span className="text-emerald-400">.</span>
+            MD SAIF<span className="text-emerald-400">.</span>
           </Link>
 
           {/* Desktop Nav */}
