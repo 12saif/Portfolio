@@ -1,0 +1,38 @@
+[
+  {
+    "name": "cohesive-health-patients-mobile-frontend",
+    "fullName": "cohesive-health/cohesive-health-patients-mobile-frontend",
+    "description": "Frontend code repository for Cohesive Health patients mobile application.",
+    "language": "JavaScript",
+    "isPrivate": true,
+    "link": "https://play.google.com/store/apps/details?id=in.cohesivehealth.patients.mobile&hl=en_IN",
+    "tags": ["React Native", "Expo", "API Integration"]
+  },
+  {
+    "name": "cohesive-health-doctors-web-react",
+    "fullName": "cohesive-health/cohesive-health-doctors-web-react",
+    "description": "Cross-platform Doctor Dashboard accessible on Web (React.js). Enables doctors to manage appointments, patient records, DICOM diagnostics, and prescriptions in real-time.",
+    "language": "JavaScript",
+    "isPrivate": true,
+    "link": "https://www.doctors.cohezohealth.in/login",
+    "tags": ["React.js", "OHIF Viewer", "DICOM"]
+  },
+  {
+    "name": "cohesive-health-doctors-mobile-frontend",
+    "fullName": "cohesive-health/cohesive-health-doctors-mobile-frontend",
+    "description": "Mobile application frontend for Cohesive Health doctors to manage patient workflows, appointments, and schedules on the go.",
+    "language": "JavaScript",
+    "isPrivate": true,
+    "link": "",
+    "tags": ["React Native"]
+  },
+  {
+    "name": "gip-front-end-react-js",
+    "fullName": "gipbookstore/gip-front-end-react-js",
+    "description": "Frontend React application for GIP Bookstore featuring product browsing, cart management, and secure checkout.",
+    "language": "JavaScript",
+    "isPrivate": true,
+    "link": "",
+    "tags": ["React.js"]
+  }
+]
