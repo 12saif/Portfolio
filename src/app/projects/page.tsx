@@ -49,7 +49,7 @@ export default async function ProjectsPage() {
     }
 
     const res = await fetch(
-      "https://api.github.com/users/12saif/repos?sort=updated&per_page=100",
+      "https://api.github.com/users/12saif/repos?sort=updated&per_page=1000",
       { headers, next: { revalidate: 3600 } }
     );
 
@@ -68,7 +68,7 @@ export default async function ProjectsPage() {
 
   return (
     <main className="min-h-screen bg-[#050505] pt-28 pb-32">
-      <div className="w-full max-w-[1600px] mx-auto px-6 md:px-12 lg:px-24">
+      <div className="w-full max-w-[2000px] mx-auto px-6 md:px-12 lg:px-24">
         {/* Page Header */}
         <div className="mb-16">
           <span className="text-sm font-medium tracking-widest text-emerald-400 uppercase">
@@ -94,7 +94,7 @@ export default async function ProjectsPage() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8">
             {orgProjects.map((project) => {
               const hasLink = project.link && project.link.length > 0;
               const formattedName = project.name
@@ -176,7 +176,7 @@ export default async function ProjectsPage() {
               </h2>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8">
               {personalRepos.map((project) => {
                 const link = project.homepage || project.html_url;
                 const formattedName = project.name
